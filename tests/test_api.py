@@ -7,10 +7,10 @@ def test_prediction():
     response = client.post(
         "/predict",
         json={
-            "SepalLengthCm": 5.1,
-            "SepalWidthCm": 3.5,
-            "PetalLengthCm": 1.4,
-            "PetalWidthCm": 0.2
+            "sepal_length": 5.1,
+            "sepal_width": 3.5,
+            "petal_length": 1.4,
+            "petal_width": 0.2
         }
     )
     assert response.status_code == 200
